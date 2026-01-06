@@ -1,0 +1,16 @@
+
+
+# Eclipse / STS
+.metadata/
+.project
+.classpath
+.settings/
+
+# Maven
+target/
+
+# Node
+node_modules/
+
+# Logs
+*.log
